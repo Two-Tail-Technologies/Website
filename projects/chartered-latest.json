@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "installerUrl": "https://github.com/Two-Tail-Technologies/Website/releases/download/chartered-v1.0.4/Chartered-Setup-1.0.4.exe",
-  "sha256": "4169105e58349de42f0fa7dd6b258d4a3cd450ba5bd744a84859869466114f33",
+  "version": "1.1.0",
+  "installerUrl": "https://github.com/Two-Tail-Technologies/Website/releases/download/chartered-v1.1.0/Chartered-Setup-1.1.0.exe",
+  "sha256": "598aca93b6dbdcf837477b8ec4c13051bc156d1f33caacfabcddd0b64e605ff0",
   "notesUrl": "https://two-tail-technologies.github.io/Website/projects/chartered.html",
   "minVersion": "1.0.0"
 }
